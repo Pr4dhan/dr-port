@@ -67,7 +67,7 @@ export default function Abour() {
               </div>
               <div>
                 <div className="text-xl font-bold text-stone-800 dark:text-stone-200">
-                  MS Opthalmology
+                  MS Opthalmology (VIMSAR)
                 </div>
                 <div className="text-sm font-normal whitespace-normal text-justify text-stone-700 dark:text-stone-200">
                   With over 12 years of experience, advanced ophthalmic care is
