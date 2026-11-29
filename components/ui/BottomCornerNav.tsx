@@ -24,7 +24,7 @@ const BottomCornerNav = () => {
     { href: "/about", label: "About" },
     { href: "/expert", label: "Expertise" },
     { href: "/opticare", label: "Opticare" },
-    { href: "/appointment", label: "Book Appointment" },
+    { href: "/appointment#opticare-booking", label: "Book Appointment" },
   ];
 
   return (
@@ -50,7 +50,7 @@ const BottomCornerNav = () => {
           >
             <nav className="flex flex-col items-start gap-4">
               {links.map(({ href, label }) => {
-                const isActive = pathname === href;
+                const isActive = pathname === href.split("#")[0];
                 return (
                   <Link
                     key={href}

@@ -21,6 +21,7 @@ const locations = [
     phones: [{ label: "+91 81143 88593", href: "+918114388593" }, { label: "+91 94387 94618", href: "+919438794618" }],
   },
   {
+    id: "opticare-booking",
     name: "Opticare Eye Hub",
     area: "Niladri Vihar, Bhubaneswar",
     image: "https://res.cloudinary.com/pr4dhan/image/upload/v1795937536/Opticare.jpg",
@@ -34,7 +35,7 @@ const locations = [
 
 export default function Appointment() {
   return (
-    <main className="overflow-hidden text-stone-800 dark:text-stone-200">
+    <main className="text-stone-800 dark:text-stone-200">
       <section id="locations" className="mx-auto max-w-7xl px-6 pb-12 pt-24 sm:px-10 lg:px-16 lg:pb-14 lg:pt-28">
         <div className="inline-flex items-center gap-2 rounded-full border border-teal-700/20 bg-teal-50 px-4 py-2 text-xs font-semibold uppercase tracking-[0.18em] text-teal-800 dark:border-teal-400/20 dark:bg-teal-950/40 dark:text-teal-300">
           <span className="h-2 w-2 rounded-full bg-teal-500" /> Consultations in Bhubaneswar
@@ -46,7 +47,7 @@ export default function Appointment() {
         <p className="mb-4 mt-6 text-sm leading-6 text-stone-500 dark:text-stone-400">These are the doctor’s visiting hours. Please call ahead to confirm availability.</p>
           <div className="grid gap-4 lg:grid-cols-2">
             {locations.map((location) => (
-              <article key={location.name} className="flex h-full flex-col rounded-[1.5rem] border border-stone-200 bg-white p-4 shadow-sm dark:border-stone-800 dark:bg-stone-900 sm:p-5">
+              <article key={location.name} id={location.id} tabIndex={location.id ? -1 : undefined} className="scroll-mt-20 flex h-full flex-col rounded-[1.5rem] border border-stone-200 bg-white p-4 shadow-sm dark:border-stone-800 dark:bg-stone-900 sm:p-5">
                 <div className="flex items-center gap-3 border-b border-stone-100 pb-3 dark:border-stone-800">
                   <div className="relative flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-stone-100 bg-white p-2 dark:border-stone-700"><Image src={location.image} alt="" width={80} height={80} className="h-full w-full object-contain" /></div>
                   <div><p className="text-xs font-semibold uppercase tracking-[0.16em] text-teal-700 dark:text-teal-400">{location.area}</p><h3 className="mt-2 text-xl font-bold tracking-tight sm:text-2xl">{location.name}</h3></div>
