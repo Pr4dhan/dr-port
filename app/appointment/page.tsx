@@ -34,7 +34,7 @@ export default function Appointment() {
 
             <HospitalCard
               name="Opticare Eye Hub"
-              imageUrl="https://res.cloudinary.com/pr4dhan/image/upload/c_auto,h_240,w_240/e_upscale/f_auto/q_auto/Screenshot_2026-11-29_at_12.59.45_PM_d4oxgk.png"
+              imageUrl="https://res.cloudinary.com/pr4dhan/image/upload/v1795937536/Opticare.jpg"
               schedule="Mon to Sat: 6.30 PM to 7.30 PM"
               location="Infront of Buddha Jayanti Park, Niladri Vihar, Chandrasekharpur, Bhubaneswar, Odisha 751021"
               mapUrl="https://maps.app.goo.gl/jG5PYUKT5oxr7Qig7"
