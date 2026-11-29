@@ -26,6 +26,7 @@ export default function Appointment() {
               imageUrl="https://res.cloudinary.com/pr4dhan/image/upload/v1745128981/KAra_arqohe.png"
               schedule="Mon to Sat: 9 AM to 5 PM"
               location="10, Janpath, Satya Nagar, Bhubaneswar, Odisha, 751007"
+              mapUrl="https://maps.app.goo.gl/jG5PYUKT5oxr7Qig7"
               phone=" (+91) 81143 88593"
               phone2=" (+91) 94387 94618"
               // isOpen={true}
@@ -36,7 +37,7 @@ export default function Appointment() {
               imageUrl="https://res.cloudinary.com/pr4dhan/image/upload/c_auto,h_240,w_240/e_upscale/f_auto/q_auto/Screenshot_2026-11-29_at_12.59.45_PM_d4oxgk.png"
               schedule="Mon to Sat: 6.30 PM to 7.30 PM"
               location="Infront of Buddha Jayanti Park, Niladri Vihar, Chandrasekharpur, Bhubaneswar, Odisha 751021"
-              mapUrl="https://share.google/gLJjqd7dm3oFPt6h3"
+              mapUrl="https://maps.app.goo.gl/jG5PYUKT5oxr7Qig7"
               phone=" (+91) 79786 41851"
               phone2=" (+91) 79786 41851"
               // isOpen={false}
