@@ -1,7 +1,8 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 
 const photos = [
   { src: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T8nh7lguiAjlaNqVroAD1PBP8WtP0X5P3a8ehfMC2_0peu1GjnrdwNsjUkax0ABxs6kykl7iPOR3VhBz8ZUVlWbYUHkXrkH2MZIZ7lElRIBWf80KRNv46F-YBYa_2lCPMf9Z_sAQiBO0A=w1200-h1600-k-no", alt: "Exterior of Opticare Eye Hub" },
@@ -14,6 +15,12 @@ const photos = [
 export default function ClinicGallery() {
   const [active, setActive] = useState(0);
   const [playing, setPlaying] = useState(true);
+  const touchStart = useRef<{ x: number; y: number } | null>(null);
+
+  const move = (direction: number) => {
+    setActive((index) => (index + direction + photos.length) % photos.length);
+    setPlaying(false);
+  };
 
   useEffect(() => {
     if (!playing) return;
@@ -23,10 +30,24 @@ export default function ClinicGallery() {
 
   return (
     <div aria-label="Opticare Eye Hub photo gallery" aria-roledescription="carousel">
-      <div className="relative aspect-[4/3] overflow-hidden bg-stone-100 dark:bg-stone-800">
+      <div
+        className="group relative aspect-[4/3] overflow-hidden bg-stone-100 dark:bg-stone-800"
+        onTouchStart={(event) => { const touch = event.touches[0]; touchStart.current = { x: touch.clientX, y: touch.clientY }; }}
+        onTouchEnd={(event) => {
+          const start = touchStart.current;
+          touchStart.current = null;
+          if (!start) return;
+          const touch = event.changedTouches[0];
+          const dx = touch.clientX - start.x;
+          const dy = touch.clientY - start.y;
+          if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) move(dx < 0 ? 1 : -1);
+        }}
+      >
         {photos.map((photo, index) => (
           <Image key={photo.src} src={photo.src} alt={index === active ? photo.alt : ""} aria-hidden={index !== active} fill unoptimized priority={index === 0} sizes="(max-width: 1024px) 100vw, 50vw" className={`object-cover transition-opacity duration-700 motion-reduce:transition-none ${index === active ? "opacity-100" : "opacity-0"}`} />
         ))}
+        <button type="button" onClick={() => move(-1)} aria-label="Previous photo" className="hidden sm:block absolute left-3 top-1/2 -translate-y-1/2 rounded-full bg-white/30 dark:bg-black/30 p-2 text-white backdrop-blur-sm transition-all opacity-0 group-hover:opacity-100 focus:opacity-100 hover:bg-white/50 dark:hover:bg-black/50"><ChevronLeft size={20} /></button>
+        <button type="button" onClick={() => move(1)} aria-label="Next photo" className="hidden sm:block absolute right-3 top-1/2 -translate-y-1/2 rounded-full bg-white/30 dark:bg-black/30 p-2 text-white backdrop-blur-sm transition-all opacity-0 group-hover:opacity-100 focus:opacity-100 hover:bg-white/50 dark:hover:bg-black/50"><ChevronRight size={20} /></button>
       </div>
       <div className="flex items-center justify-between bg-white px-5 py-3 dark:bg-stone-900 sm:px-6">
         <div className="flex gap-2" aria-label="Choose a photo">

@@ -18,7 +18,7 @@ const locations = [
     hours: "9:00 AM – 2:00 PM",
     address: "10, Janpath, Satya Nagar, Bhubaneswar, Odisha 751007",
     map: "https://www.google.com/maps/search/?api=1&query=Kar+Vision+Eye+Hospital+10+Janpath+Satya+Nagar+Bhubaneswar",
-    phones: [{ label: "+91 81143 88593", href: "+918114388593" }, { label: "+91 94387 94618", href: "+919438794618" }],
+    phones: [{ label: "+91 94387 94618", href: "+919438794618" }],
   },
   {
     id: "opticare-booking",
