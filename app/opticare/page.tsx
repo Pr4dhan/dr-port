@@ -40,9 +40,9 @@ export default function OpticarePage() {
               <span className="h-2 w-2 rounded-full bg-teal-500" /> Eye care in Bhubaneswar
             </div>
             <h1 className="max-w-2xl text-5xl font-bold leading-[1.04] tracking-tight sm:text-6xl xl:text-7xl">
-              See better.<br /><span className="text-teal-700 dark:text-teal-400">Live brighter.</span>
+              Welcome to <span className="text-teal-700 dark:text-teal-400">Opticare Eye Hub</span>
             </h1>
-            <p className="mt-7 text-xl font-semibold sm:text-2xl">Welcome to Opticare Eye Hub.</p>
+            <p className="mt-7 text-xl font-semibold text-stone-700 dark:text-stone-300 sm:text-2xl">See better. Live brighter.</p>
             <p className="mt-4 max-w-xl text-base leading-8 text-stone-600 dark:text-stone-400 sm:text-lg">
               A place for thoughtful eye care, right here in Niladri Vihar. Get in touch to plan your visit and take the next step toward clearer vision.
             </p>
@@ -80,7 +80,7 @@ export default function OpticarePage() {
           <div><p className="text-xs font-bold uppercase tracking-[0.2em] text-teal-300">We’re here to help</p><h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">Let’s look after your vision.</h2><p className="mt-4 max-w-xl leading-7 text-stone-300">Call or email Opticare Eye Hub to ask about your visit. You can also follow along on social media.</p></div>
           <div className="flex flex-col items-start gap-4 lg:items-end"><a href="tel:+917978641851" className="text-2xl font-semibold tracking-tight hover:text-teal-300">+91 79786 41851</a><a href="mailto:opticareeyehub@gmail.com" className="inline-flex items-center gap-2 text-sm text-stone-300 hover:text-white"><Mail size={16} /> opticareeyehub@gmail.com</a><div className="mt-2 flex flex-wrap gap-3"><a href="https://www.instagram.com/opticareeyehub/" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/25 px-4 py-2 text-sm hover:bg-white/10"><FaInstagram /> Instagram <ArrowUpRight size={14} /></a><a href="https://www.facebook.com/p/Opticare-Eye-Hub-61595544686923/" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/25 px-4 py-2 text-sm hover:bg-white/10"><FaFacebookF /> Find us on Facebook <ArrowUpRight size={14} /></a></div></div>
         </div>
-        <p className="mt-8 text-center text-sm text-stone-500">Looking for Dr Anuradha Pradhan’s visiting schedule? <Link href="/appointment" className="font-semibold text-teal-700 hover:underline dark:text-teal-400">View appointments</Link></p>
+        <p className="mt-8 text-center text-sm text-stone-500">Looking for Dr Anuradha Pradhan’s visiting schedule? <Link href="/appointment#opticare-booking" className="font-semibold text-teal-700 hover:underline dark:text-teal-400">View appointments</Link></p>
       </section>
       <Footer />
     </main>
