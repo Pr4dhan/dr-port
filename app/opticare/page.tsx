@@ -39,8 +39,8 @@ export default function OpticarePage() {
             <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-teal-700/20 bg-teal-50 px-4 py-2 text-xs font-semibold uppercase tracking-[0.18em] text-teal-800 dark:border-teal-400/20 dark:bg-teal-950/40 dark:text-teal-300">
               <span className="h-2 w-2 rounded-full bg-teal-500" /> Eye care in Bhubaneswar
             </div>
-            <h1 className="max-w-2xl text-5xl font-bold leading-[1.04] tracking-tight sm:text-6xl xl:text-7xl">
-              Welcome to <span className="text-teal-700 dark:text-teal-400">Opticare Eye Hub</span>
+            <h1 className="max-w-2xl text-[clamp(1.8rem,7.5vw,3rem)] font-bold leading-[1.08] tracking-tight sm:text-6xl xl:text-7xl">
+              Welcome to <span className="whitespace-nowrap text-teal-700 dark:text-teal-400">Opticare Eye Hub</span>
             </h1>
             <p className="mt-7 text-xl font-semibold text-stone-700 dark:text-stone-300 sm:text-2xl">See better. Live brighter.</p>
             <p className="mt-4 max-w-xl text-base leading-8 text-stone-600 dark:text-stone-400 sm:text-lg">
