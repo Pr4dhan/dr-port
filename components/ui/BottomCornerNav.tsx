@@ -23,6 +23,7 @@ const BottomCornerNav = () => {
     { href: "/", label: "Home" },
     { href: "/about", label: "About" },
     { href: "/expert", label: "Expertise" },
+    { href: "/opticare", label: "Opticare" },
     { href: "/appointment", label: "Book Appointment" },
   ];
 
