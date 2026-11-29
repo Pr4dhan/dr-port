@@ -5,7 +5,7 @@ export default function Footer() {
   return (
     <footer className="w-full py-8">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <ul className="text-base flex items-center justify-center flex-row gap-6 md:gap-10 mb-2">
+        <ul className="text-base flex flex-wrap items-center justify-center flex-row gap-x-6 gap-y-2 md:gap-x-10 mb-2">
           <li>
             <Link
               href="./"
@@ -28,6 +28,14 @@ export default function Footer() {
               className="text-stone-600 dark:text-stone-400 hover:text-stone-800 font-bold dark:hover:text-stone-200"
             >
               Expertise
+            </Link>
+          </li>
+          <li>
+            <Link
+              href="/opticare"
+              className="text-stone-600 dark:text-stone-400 hover:text-stone-800 font-bold dark:hover:text-stone-200"
+            >
+              Opticare
             </Link>
           </li>
         </ul>
