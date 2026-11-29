@@ -8,6 +8,7 @@ interface HospitalCardProps {
   imageUrl: string;
   schedule: string;
   location: string;
+  mapUrl: string;
   phone: string;
   phone2: string;
   // isOpen?: boolean;
@@ -18,6 +19,7 @@ const HospitalCard = ({
   imageUrl,
   schedule,
   location,
+  mapUrl,
   phone,
   phone2,
 }: // isOpen = true,
@@ -39,7 +41,7 @@ HospitalCardProps) => {
         {/* Hospital Info */}
         <div className="flex-1">
           <div className="flex items-center justify-between">
-            <h3 className="text-xl font-bold text-stone-700 dark:text-stone-300">
+            <h3 className="text-xl font-bold text-stone-700 dark:text-stone-300" >
               {name}
             </h3>
             {/* <Badge 
@@ -59,7 +61,9 @@ HospitalCardProps) => {
           {/* Location */}
           <div className="mt-1 flex items-center text-sm text-stone-700 dark:text-stone-300 font-bold">
             <MapPin className="w-4 h-4 mr-2 text-stone-800 dark:text-stone-200" />
-            <span>{location}</span>
+            <a href={mapUrl} 
+            target="_blank" 
+            rel="map location">{location}</a>
           </div>
 
           {/* Contact */}

@@ -32,12 +32,13 @@ export default function Appointment() {
             />
 
             <HospitalCard
-              name="Shree Hospitals"
-              imageUrl="https://res.cloudinary.com/pr4dhan/image/upload/v1745128982/shreeS_u0rkx0.png"
-              schedule="Mon to Sat: 6 PM to 7 PM"
-              location="246, Lewis Rd, BJB Nagar, Bhubaneswar, Odisha 751014"
-              phone=" (+91) 90400 96460"
-              phone2=" (+91) 90400 96450"
+              name="Opticare Eye Hub"
+              imageUrl="https://res.cloudinary.com/pr4dhan/image/upload/c_auto,h_240,w_240/e_upscale/f_auto/q_auto/Screenshot_2026-11-29_at_12.59.45_PM_d4oxgk.png"
+              schedule="Mon to Sat: 6.30 PM to 7.30 PM"
+              location="Infront of Buddha Jayanti Park, Niladri Vihar, Chandrasekharpur, Bhubaneswar, Odisha 751021"
+              mapUrl="https://share.google/gLJjqd7dm3oFPt6h3"
+              phone=" (+91) 79786 41851"
+              phone2=" (+91) 79786 41851"
               // isOpen={false}
             />
           </div>
