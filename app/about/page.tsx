@@ -101,6 +101,34 @@ export default function Abour() {
             </div>
           </div>
         </div>
+        <section className="w-full max-w-4xl px-4 pb-12 sm:pb-16" aria-labelledby="conference-heading">
+          <div className="mb-6 text-center">
+            <h2 id="conference-heading" className="text-2xl font-semibold text-stone-800 dark:text-stone-200 md:text-4xl">
+              Conferences &amp; Academic Events
+            </h2>
+            <p className="mt-3 text-base text-stone-700 dark:text-stone-300 md:text-lg">
+              42nd Annual Conference of the Odisha State Ophthalmological Society, 2026
+            </p>
+          </div>
+          <div className="grid gap-4 sm:aspect-[2/1] sm:grid-cols-[2fr_1fr] sm:gap-6">
+            <Image
+              src="/about/osocon-2026-stage.jpeg"
+              alt="A group on stage at the 2026 Odisha State Ophthalmological Society conference"
+              width={1280}
+              height={960}
+              sizes="(max-width: 640px) 100vw, 540px"
+              className="aspect-[4/3] h-auto w-full rounded-lg object-cover shadow-sm sm:h-full sm:min-h-0"
+            />
+            <Image
+              src="/about/osocon-2026-presentation.jpeg"
+              alt="A presentation at the 2026 Odisha State Ophthalmological Society conference"
+              width={720}
+              height={1280}
+              sizes="(max-width: 640px) 100vw, 203px"
+              className="h-auto w-full rounded-lg shadow-sm sm:h-full sm:min-h-0 sm:object-cover sm:object-center"
+            />
+          </div>
+        </section>
         <div className="w-full max-w-4xl mx-auto aspect-video my-4 sm:my-0">
           <iframe
             className="w-full h-full rounded-lg"

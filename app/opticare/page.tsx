@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowDown, ArrowRight, ArrowUpRight, Clock3, Eye, Mail, MapPin, Phone } from "lucide-react";
 import { FaFacebookF, FaInstagram } from "react-icons/fa6";
 import Footer from "@/components/layout/Footer";
+import ClinicGallery from "./ClinicGallery";
 
 export const metadata: Metadata = {
   title: "Opticare Eye Hub | Eye Care in Bhubaneswar",
@@ -15,18 +15,16 @@ export const metadata: Metadata = {
     siteName: "Opticare Eye Hub",
     type: "website",
     images: [{
-      url: "https://www.anuradhapradhan.com/opticare-share.jpg",
-      width: 1200,
-      height: 630,
+      url: "https://res.cloudinary.com/pr4dhan/image/upload/v1795937536/Opticare.jpg",
       type: "image/jpeg",
-      alt: "Opticare Eye Hub — See Better. Live Brighter.",
+      alt: "Opticare Eye Hub",
     }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Opticare Eye Hub | See Better. Live Brighter.",
     description: "Visit Opticare Eye Hub in Niladri Vihar, Bhubaneswar.",
-    images: ["https://www.anuradhapradhan.com/opticare-share.jpg"],
+    images: ["https://res.cloudinary.com/pr4dhan/image/upload/v1795937536/Opticare.jpg"],
   },
 };
 
@@ -56,9 +54,9 @@ export default function OpticarePage() {
           <div className="relative">
             <div className="absolute -left-5 -top-5 h-32 w-32 rounded-full bg-teal-400/20 blur-3xl" />
             <div className="relative overflow-hidden rounded-[2rem] border border-stone-200 bg-stone-100 shadow-xl shadow-stone-900/10 dark:border-stone-800 dark:bg-stone-900">
-              <Image src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T8nh7lguiAjlaNqVroAD1PBP8WtP0X5P3a8ehfMC2_0peu1GjnrdwNsjUkax0ABxs6kykl7iPOR3VhBz8ZUVlWbYUHkXrkH2MZIZ7lElRIBWf80KRNv46F-YBYa_2lCPMf9Z_sAQiBO0A=w1200-h1600-k-no" alt="Exterior of Opticare Eye Hub" width={900} height={750} unoptimized className="aspect-[4/3] w-full object-cover" priority />
+              <ClinicGallery />
               <div className="flex items-center justify-between gap-4 bg-white p-5 dark:bg-stone-900 sm:p-6">
-                <div><p className="text-xs font-semibold uppercase tracking-[0.18em] text-teal-700 dark:text-teal-400">Your neighbourhood eye hub</p><p className="mt-1 font-semibold">Opticare Eye Hub</p><a href={mapsUrl} target="_blank" rel="noreferrer" className="mt-1 inline-block text-xs text-stone-500 hover:underline dark:text-stone-400">Photo: Sujit ku sahoo 85 / Google Maps</a></div>
+                <div><p className="text-xs font-semibold uppercase tracking-[0.18em] text-teal-700 dark:text-teal-400">Your neighbourhood eye hub</p><p className="mt-1 font-semibold">Opticare Eye Hub</p></div>
                 <div className="rounded-full bg-teal-50 p-3 text-teal-700 dark:bg-teal-950 dark:text-teal-400"><Eye size={24} /></div>
               </div>
             </div>
@@ -80,7 +78,7 @@ export default function OpticarePage() {
       <section className="mx-auto max-w-7xl px-6 py-16 sm:px-10 lg:px-16 lg:py-24">
         <div className="grid gap-8 rounded-[2rem] bg-stone-900 p-8 text-white dark:bg-teal-950 sm:p-12 lg:grid-cols-[1fr_auto] lg:items-center">
           <div><p className="text-xs font-bold uppercase tracking-[0.2em] text-teal-300">We’re here to help</p><h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">Let’s look after your vision.</h2><p className="mt-4 max-w-xl leading-7 text-stone-300">Call or email Opticare Eye Hub to ask about your visit. You can also follow along on social media.</p></div>
-          <div className="flex flex-col items-start gap-4 lg:items-end"><a href="tel:+917978641851" className="text-2xl font-semibold tracking-tight hover:text-teal-300">+91 79786 41851</a><a href="mailto:opticareeyehub@gmail.com" className="inline-flex items-center gap-2 text-sm text-stone-300 hover:text-white"><Mail size={16} /> opticareeyehub@gmail.com</a><div className="mt-2 flex flex-wrap gap-3"><a href="https://www.instagram.com/opticareeyehub/" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/25 px-4 py-2 text-sm hover:bg-white/10"><FaInstagram /> Instagram <ArrowUpRight size={14} /></a><a href="https://www.facebook.com/search/top?q=Opticare%20Eye%20Hub" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/25 px-4 py-2 text-sm hover:bg-white/10"><FaFacebookF /> Find us on Facebook <ArrowUpRight size={14} /></a></div></div>
+          <div className="flex flex-col items-start gap-4 lg:items-end"><a href="tel:+917978641851" className="text-2xl font-semibold tracking-tight hover:text-teal-300">+91 79786 41851</a><a href="mailto:opticareeyehub@gmail.com" className="inline-flex items-center gap-2 text-sm text-stone-300 hover:text-white"><Mail size={16} /> opticareeyehub@gmail.com</a><div className="mt-2 flex flex-wrap gap-3"><a href="https://www.instagram.com/opticareeyehub/" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/25 px-4 py-2 text-sm hover:bg-white/10"><FaInstagram /> Instagram <ArrowUpRight size={14} /></a><a href="https://www.facebook.com/p/Opticare-Eye-Hub-61595544686923/" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/25 px-4 py-2 text-sm hover:bg-white/10"><FaFacebookF /> Find us on Facebook <ArrowUpRight size={14} /></a></div></div>
         </div>
         <p className="mt-8 text-center text-sm text-stone-500">Looking for Dr Anuradha Pradhan’s visiting schedule? <Link href="/appointment" className="font-semibold text-teal-700 hover:underline dark:text-teal-400">View appointments</Link></p>
       </section>
