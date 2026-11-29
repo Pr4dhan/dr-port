@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     siteName: "Opticare Eye Hub",
     type: "website",
     images: [{
-      url: "https://res.cloudinary.com/pr4dhan/image/upload/v1795937536/Opticare.jpg",
+      url: "https://res.cloudinary.com/pr4dhan/image/upload/v1795945155/opcare_vrfzv7.jpg",
       type: "image/jpeg",
       alt: "Opticare Eye Hub",
     }],
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Opticare Eye Hub | See Better. Live Brighter.",
     description: "Visit Opticare Eye Hub in Niladri Vihar, Bhubaneswar.",
-    images: ["https://res.cloudinary.com/pr4dhan/image/upload/v1795937536/Opticare.jpg"],
+    images: ["https://res.cloudinary.com/pr4dhan/image/upload/v1795945155/opcare_vrfzv7.jpg"],
   },
 };
 

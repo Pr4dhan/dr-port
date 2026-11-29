@@ -1,151 +1,43 @@
-"use client";
-
 import Image from "next/image";
-// import { useState, useEffect } from "react";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 import Footer from "@/components/layout/Footer";
 import EmblaCarousel from "@/components/ui/EmblaCarousel";
 
-const slides = [
-  {
-    src: "https://res.cloudinary.com/pr4dhan/image/upload/c_crop,w_800,h_300,g_auto,e_improve,e_sharpen/v1767512452/1c_ecdv4z.jpg",
-    text: "Oculoplasty Surgery",
-  },
-  {
-    src: "https://res.cloudinary.com/pr4dhan/image/upload/c_crop,w_800,h_300,g_auto,e_improve,e_sharpen/v1767512148/1b_dt6sqm.jpg",
-    text: "Cataract Treatment",
-  },
-  {
-    src: "https://res.cloudinary.com/pr4dhan/image/upload/c_crop,w_800,h_300,g_auto,e_improve,e_sharpen/v1767512148/1a_jcu8ly.jpg",
-    text: "Retina Surgery",
-  },
-  // {
-  //   src: "https://res.cloudinary.com/pr4dhan/image/upload/v1741926162/s4_esktsk.svg",
-  //   text: "Glaucoma Treatment",
-  // },
-  // {
-  //   src: "https://res.cloudinary.com/pr4dhan/image/upload/v1741926160/s5_jjcldb.svg",
-  //   text: "Eye Checkup & Consultation",
-  // },
+const specialties = [
+  { title: "Oculoplasty and Cosmetic Eye Surgery", image: "https://res.cloudinary.com/pr4dhan/image/upload/v1741928833/oplas_ayomhs.webp", alt: "Oculoplasty", description: "As an Oculoplasty expert, I specialize in the diagnosis and surgical treatment of eyelid, lacrimal (tear duct), and orbital disorders. My focus is on enhancing both the function and aesthetic appearance of your eyes." },
+  { title: "Advanced Cataract Surgery", image: "https://res.cloudinary.com/pr4dhan/image/upload/v1741928833/catrac_hqmlm4.jpg", alt: "Cataract", description: "I perform advanced cataract surgery using techniques like phacoemulsification and premium intraocular lens implants to help restore clear vision." },
+  { title: "Dacryocystorhinostomy Surgery", image: "https://res.cloudinary.com/pr4dhan/image/upload/v1741928832/dcr_lhcopa.webp", alt: "DCR", description: "With experience in DCR surgery, I treat blocked tear ducts to support proper tear drainage and provide relief from excessive tearing and related discomfort." },
 ];
 
+const slides = [
+  { src: "https://res.cloudinary.com/pr4dhan/image/upload/c_crop,w_800,h_300,g_auto,e_improve,e_sharpen/v1767512452/1c_ecdv4z.jpg", text: "Oculoplasty Surgery" },
+  { src: "https://res.cloudinary.com/pr4dhan/image/upload/c_crop,w_800,h_300,g_auto,e_improve,e_sharpen/v1767512148/1b_dt6sqm.jpg", text: "Cataract Treatment" },
+  { src: "https://res.cloudinary.com/pr4dhan/image/upload/c_crop,w_800,h_300,g_auto,e_improve,e_sharpen/v1767512148/1a_jcu8ly.jpg", text: "Retina Surgery" },
+];
+
+
 export default function Expert() {
-  return (
-    <>
-      <div className="flex flex-col justify-center w-full text-center mb-12 xl:justify-center pt-24 text-3xl text-black dark:text-white font-bold">
-        <div className="text-2xl md:text-4xl text-stone-800 dark:text-stone-200 font-semibold mb-4">
-          My Expertise
+  return <main className="overflow-hidden text-stone-800 dark:text-stone-200">
+    <section className="mx-auto max-w-7xl px-6 pb-16 pt-28 sm:px-10 lg:px-16 lg:pt-36">
+      <p className="text-xs font-bold uppercase tracking-[0.2em] text-teal-700 dark:text-teal-400">Specialist eye care</p>
+      <h1 className="mt-4 text-4xl font-bold tracking-tight sm:text-5xl">My Expertise</h1>
+      <p className="mt-5 max-w-3xl text-base leading-8 text-stone-600 dark:text-stone-400 sm:text-lg">With over a decade of experience as an eye specialist, I focus on advanced eye care and precision surgical techniques, including Oculoplasty, Cataract and DCR surgeries.</p>
+        <div className="mt-10 grid gap-5">
+          {specialties.map((item, index) => <article key={item.title} className="group overflow-hidden rounded-[1.75rem] border border-stone-200 bg-white shadow-sm transition-shadow hover:shadow-lg dark:border-stone-800 dark:bg-zinc-950 md:grid md:grid-cols-2">
+            <div className={`relative flex items-center justify-center bg-stone-50 p-5 dark:bg-stone-900 min-h-64 md:min-h-80 ${index % 2 === 1 ? "md:order-2" : ""}`}>
+              <Image src={item.image} alt={item.alt} width={500} height={350} className="h-full max-h-72 w-full object-contain" />
+            </div>
+            <div className={`flex flex-col justify-center p-7 sm:p-8 lg:p-12`}>
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-teal-700 dark:text-teal-400">Specialist care</p>
+              <h3 className={`mt-3 font-semibold leading-tight tracking-tight text-2xl sm:text-3xl`}>{item.title}</h3>
+              <div className="mt-5 h-1 w-10 rounded-full bg-teal-500" />
+              <p className="mt-5 max-w-xl text-sm leading-7 text-stone-600 dark:text-stone-400 sm:text-base">{item.description}</p>
+            </div>
+          </article>)}
         </div>
-
-        <p className="text-base md:text-xl text-stone-700 dark:text-stone-300 mx-auto max-w-4xl p-4 text-justify">
-          With over a decade of experience as an Eye Specialist, I specialize in
-          advanced eye care and precision surgical techniques. My passion lies
-          in restoring vision and enhancing aesthetics through Oculoplasty,
-          Cataract, and DCR surgeries.
-        </p>
-      </div>
-      <div className="max-w-lg p-6 flex flex-col items-center sm:max-w-full sm:flex-row sm:justify-center space-y-4 text-3xl text-black dark:text-white font-bold">
-        <div className="flex justify-center items-center w-full max-w-[320px] 2xl:max-w-[420px] sm:mr-10 xl:mr-20">
-          <Image
-            className="object-cover rounded-lg"
-            src="https://res.cloudinary.com/pr4dhan/image/upload/v1741928833/oplas_ayomhs.webp"
-            alt="Oculoplasty"
-            width={320}
-            height={320}
-            layout="intrinsic"
-          />
-        </div>
-        <div className="max-w-lg p-6 flex flex-col items-start space-y-4 bg-white dark:bg-zinc-950 rounded-lg shadow-sm dark:shadow-gray-800">
-          <div className="text-xl font-bold text-stone-700 dark:text-stone-300">
-            Oculoplasty and Cosmetic Eye Surgery
-          </div>
-          <div className="text-sm font-normal whitespace-normal text-justify text-stone-700 dark:text-stone-300">
-            As an Oculoplasty expert, I specialize in the diagnosis and surgical
-            treatment of eyelid, lacrimal (tear duct), and orbital disorders. My
-            focus is on enhancing both the function and aesthetic appearance of
-            your eyes.
-          </div>
-          <br></br>
-          {/* <div className="text-xl font-bold text-black dark:text-white">
-            Super Specialization in Oculoplasty
-          </div>
-          <div className="text-sm font-normal whitespace-normal text-justify text-gray-700 dark:text-gray-300">
-            With 8 years of expertise in Oculoplasty, eyelid surgeries, orbital
-            trauma management, and lacrimal disorders are specialized in,
-            ensuring both functional and aesthetic eye care.
-          </div> */}
-        </div>
-      </div>
-
-      <div className="max-w-lg p-6 flex flex-col-reverse items-center sm:max-w-full sm:flex-row sm:justify-center space-y-4 text-3xl text-black dark:text-white font-bold">
-        <div className="max-w-lg p-6 flex flex-col items-start space-y-4 bg-white dark:bg-zinc-950 rounded-lg shadow-sm dark:shadow-gray-800">
-          <div className="text-xl font-bold text-stone-700 dark:text-stone-300">
-            Advanced Cataract Surgery
-          </div>
-          <div className="text-sm font-normal whitespace-normal text-justify text-stone-700 dark:text-stone-300">
-            I am highly skilled in performing advanced cataract surgery,
-            utilizing techniques like phacoemulsification and premium
-            intraocular lens implants to restore clear vision with the highest
-            levels of precision and safety.
-          </div>
-          {/* <div className="text-xl font-bold text-black dark:text-white">
-            Super Specialization in Oculoplasty
-          </div>
-          <div className="text-sm font-normal whitespace-normal text-justify text-gray-700 dark:text-gray-300">
-            With 8 years of expertise in Oculoplasty, eyelid surgeries, orbital
-            trauma management, and lacrimal disorders are specialized in,
-            ensuring both functional and aesthetic eye care.
-          </div> */}
-        </div>
-        <div className="flex justify-center items-center w-full max-w-[320px] 2xl:max-w-[420px] mb-4 sm:mb-0 sm:ml-10 xl:ml-20">
-          <Image
-            className="object-cover rounded-lg"
-            src="https://res.cloudinary.com/pr4dhan/image/upload/v1741928833/catrac_hqmlm4.jpg"
-            alt="Cataract"
-            width={320}
-            height={320}
-            layout="intrinsic"
-          />
-        </div>
-      </div>
-
-      <div className="max-w-lg p-6 flex flex-col items-center sm:max-w-full sm:flex-row sm:justify-center space-y-4 text-3xl text-black dark:text-white font-bold">
-        <div className="flex justify-center items-center w-full max-w-[320px] 2xl:max-w-[420px] sm:mr-10 xl:mr-20">
-          <Image
-            className="object-cover rounded-lg"
-            src="https://res.cloudinary.com/pr4dhan/image/upload/v1741928832/dcr_lhcopa.webp"
-            alt="DCR"
-            width={320}
-            height={320}
-            layout="intrinsic"
-          />
-        </div>
-        <div className="max-w-lg p-6 flex flex-col items-start space-y-4 bg-white dark:bg-zinc-950 rounded-lg shadow-sm dark:shadow-gray-800">
-          <div className="text-xl font-bold text-stone-700 dark:text-stone-300">
-            Dacryocystorhinostomy Surgery
-          </div>
-          <div className="text-sm font-normal whitespace-normal text-justify text-stone-700 dark:text-stone-300">
-            With extensive experience in DCR surgery, I effectively treat
-            blocked tear ducts, ensuring proper tear drainage and providing
-            relief from excessive tearing and related discomfort.
-          </div>
-          {/* <div className="text-xl font-bold text-black dark:text-white">
-            Super Specialization in Oculoplasty
-          </div>
-          <div className="text-sm font-normal whitespace-normal text-justify text-gray-700 dark:text-gray-300">
-            With 8 years of expertise in Oculoplasty, eyelid surgeries, orbital
-            trauma management, and lacrimal disorders are specialized in,
-            ensuring both functional and aesthetic eye care.
-          </div> */}
-        </div>
-      </div>
-
-      <div className="w-full flex items-center justify-center py-10">
-        <div className="relative w-full max-w-[70rem] px-4">
-          <EmblaCarousel slides={slides} />
-        </div>
-      </div>
-      <Footer />
-    </>
-  );
+    </section>
+    <section className="mx-auto max-w-7xl px-6 py-16 sm:px-10 lg:px-16"><EmblaCarousel slides={slides} /><Link href="/appointment" className="mt-10 inline-flex items-center gap-3 rounded-full bg-teal-700 px-6 py-3.5 text-sm font-semibold text-white hover:bg-teal-800 dark:bg-teal-500 dark:text-stone-950">Plan your visit <ArrowRight size={16} /></Link></section>
+    <Footer />
+  </main>;
 }
-

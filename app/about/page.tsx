@@ -30,237 +30,55 @@ const slides = [
 export default function Abour() {
   return (
     <>
-      <div className={"flex flex-col items-center"}>
-        <div className="m-0 p-0 flex flex-col justify-center w-full text-center mb-12 xl:justify-center pt-24 text-3xl text-stone-800 dark:text-stone-200 font-bold">
-          <div className="text-2xl md:text-4xl text-stone-800 dark:text-stone-200 font-semibold mb-4">
-            About Me
+      <div className="flex flex-col items-center text-stone-800 dark:text-stone-200">
+        <section className="mx-auto w-full max-w-7xl px-6 pb-16 pt-28 sm:px-10 lg:px-16 lg:pt-36">
+          <div className="max-w-3xl">
+            <p className="text-xs font-bold uppercase tracking-[0.2em] text-teal-700 dark:text-teal-400">About me</p>
+            <h1 className="mt-4 text-4xl font-bold tracking-tight sm:text-5xl">Dr Anuradha Pradhan</h1>
+            <p className="mt-5 max-w-2xl text-base leading-8 text-stone-600 dark:text-stone-400 sm:text-lg">I bring more than a decade of experience as an eye specialist, delivering eye care to enhance vision and promote long-term eye health.</p>
           </div>
-
-          <p className="text-base md:text-xl text-stone-700 dark:text-stone-300 mx-auto max-w-4xl px-4 text-justify md:text-center">
-            I bring more than a decade of experience as a skilled Eye
-            Specialist, delivering expert eye care to enhance vision and promote
-            long-term eye health.
-          </p>
-        </div>
-        <div className="max-w-lg sm:p-6 pb-[10px] sm:pb-[2vw] md:pb-[3vw] lg:pb-[4vw] xl:pb-[5vw] flex flex-col items-center sm:max-w-full sm:flex-row sm:justify-center space-y-4 text-3xl text-stone-800 dark:text-stone-200 font-bold">
-          <div className="flex justify-center items-center w-full max-w-[320px] 2xl:max-w-[420px] sm:mr-10 xl:mr-20">
-            <Image
-              className="object-cover rounded-lg"
-              src="https://res.cloudinary.com/pr4dhan/image/upload/v1741926104/port_ttvnzz.jpg"
-              alt="Dr Anuradha Pradhan"
-              width={320}
-              height={320}
-              layout="intrinsic"
-            />
-          </div>
-          <div className="max-w-lg p-6 flex flex-col items-start space-y-8 bg-white dark:bg-zinc-950 rounded-lg shadow-sm dark:shadow-gray-800">
-            <div className="flex flex-row justify-center items-start">
-              <div className="flex justify-center items-center w-full max-w-[64px] 2xl:max-w-[64px] mr-5">
-                <Image
-                  className="object-cover"
-                  src="https://res.cloudinary.com/pr4dhan/image/upload/v1741928833/vimsar_dsxm1v.png"
-                  alt="Vimsar"
-                  width={64}
-                  height={64}
-                  layout="intrinsic"
-                />
-              </div>
-              <div>
-                <div className="text-xl font-bold text-stone-800 dark:text-stone-200">
-                  MS Opthalmology (VIMSAR)
-                </div>
-                <div className="text-sm font-normal whitespace-normal text-justify text-stone-700 dark:text-stone-200">
-                  With over 12 years of experience, advanced ophthalmic care is
-                  specialized in to ensure optimal vision and eye health, with a
-                  focus on diagnosing and treating patients.
-                </div>
-              </div>
+          <div className="mt-10 grid items-center gap-8 md:grid-cols-[minmax(0,320px)_1fr] lg:gap-14">
+            <Image className="w-full max-w-[320px] rounded-2xl object-cover shadow-sm" src="https://res.cloudinary.com/pr4dhan/image/upload/v1741926104/port_ttvnzz.jpg" alt="Dr Anuradha Pradhan" width={320} height={320} priority />
+            <div className="grid gap-4">
+              <article className="flex items-start gap-5 rounded-2xl border border-stone-200 bg-white p-6 dark:border-stone-800 dark:bg-zinc-950">
+                <Image className="h-14 w-14 shrink-0 object-contain" src="https://res.cloudinary.com/pr4dhan/image/upload/v1741928833/vimsar_dsxm1v.png" alt="VIMSAR" width={56} height={56} />
+                <div><h2 className="text-xl font-semibold">MS Ophthalmology (VIMSAR)</h2><p className="mt-2 text-sm leading-7 text-stone-600 dark:text-stone-400">Experience in advanced ophthalmic care, with a focus on diagnosing and treating patients and supporting long-term eye health.</p></div>
+              </article>
+              <article className="flex items-start gap-5 rounded-2xl border border-stone-200 bg-white p-6 dark:border-stone-800 dark:bg-zinc-950">
+                <Image className="h-14 w-14 shrink-0 object-contain" src="https://res.cloudinary.com/pr4dhan/image/upload/v1741928832/lvpie_dyog5b.jpg" alt="LVPEI" width={56} height={56} />
+                <div><h2 className="text-xl font-semibold">Super Specialization in Oculoplasty</h2><p className="mt-2 text-sm leading-7 text-stone-600 dark:text-stone-400">Experience in eyelid surgery, orbital trauma management and lacrimal disorders, caring for both the function and appearance of the eyes.</p></div>
+              </article>
             </div>
-            <div className="flex flex-row justify-center items-start">
-              <div className="flex justify-center items-center w-full max-w-[64px] 2xl:max-w-[64px] mt-2 mr-5">
-                <Image
-                  className="object-cover "
-                  src="https://res.cloudinary.com/pr4dhan/image/upload/v1741928832/lvpie_dyog5b.jpg"
-                  alt="Lvpie"
-                  width={64}
-                  height={64}
-                  layout="intrinsic"
-                />
-              </div>
-              <div>
-                <div className="text-xl font-bold text-stone-800 dark:text-stone-200">
-                  Super Specialization in Oculoplasty
-                </div>
-                <div className="text-sm font-normal whitespace-normal text-justify text-stone-700 dark:text-stone-200">
-                  With about 10 years of expertise in Oculoplasty, eyelid
-                  surgeries, orbital trauma management, and lacrimal disorders
-                  are specialized in, ensuring both functional and aesthetic eye
-                  care.
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <section className="w-full max-w-4xl px-4 pb-12 sm:pb-16" aria-labelledby="conference-heading">
-          <div className="mb-6 text-center">
-            <h2 id="conference-heading" className="text-2xl font-semibold text-stone-800 dark:text-stone-200 md:text-4xl">
-              Conferences &amp; Academic Events
-            </h2>
-            <p className="mt-3 text-base text-stone-700 dark:text-stone-300 md:text-lg">
-              42nd Annual Conference of the Odisha State Ophthalmological Society, 2026
-            </p>
-          </div>
-          <div className="grid gap-4 sm:aspect-[2/1] sm:grid-cols-[2fr_1fr] sm:gap-6">
-            <Image
-              src="/about/osocon-2026-stage.jpeg"
-              alt="A group on stage at the 2026 Odisha State Ophthalmological Society conference"
-              width={1280}
-              height={960}
-              sizes="(max-width: 640px) 100vw, 540px"
-              className="aspect-[4/3] h-auto w-full rounded-lg object-cover shadow-sm sm:h-full sm:min-h-0"
-            />
-            <Image
-              src="/about/osocon-2026-presentation.jpeg"
-              alt="A presentation at the 2026 Odisha State Ophthalmological Society conference"
-              width={720}
-              height={1280}
-              sizes="(max-width: 640px) 100vw, 203px"
-              className="h-auto w-full rounded-lg shadow-sm sm:h-full sm:min-h-0 sm:object-cover sm:object-center"
-            />
           </div>
         </section>
-        <div className="w-full max-w-4xl mx-auto aspect-video my-4 sm:my-0">
-          <iframe
-            className="w-full h-full rounded-lg"
-            src="https://www.youtube.com/embed/YQ7CdZGyfXE?start=134&rel=0&modestbranding=1&controls=1&iv_load_policy=3&disablekb=1&playsinline=1"
-            title="YouTube video player"
-            allow="autoplay; encrypted-media; picture-in-picture"
-            allowFullScreen
-          ></iframe>
-        </div>
-
-        <div className="mt-4 sm:mt-18 p-0 flex flex-col w-full min-h-auto items-center justify-center text-center xl:justify-center 2xl:justify-center text-3xl text-stone-800 dark:text-stone-200 font-bold space-y-8">
-          <div className="text-2xl md:text-4xl text-stone-800 dark:text-stone-200 font-semibold">
-            Research Publication
-          </div>
-          <p className="text-base md:text-xl text-stone-700 dark:text-stone-300 mx-auto max-w-4xl px-4 text-justify">
-            I have an active presence in academics and research, with multiple
-            papers published in renowned medical journals. My work focuses on
-            contributing to innovation in ophthalmology.
-          </p>
-        </div>
-        {/* corosel section */}
-        <div className="m-0 p-0 max-w-[80rem] flex flex-col justify-evenly items-center">
-          <div className="w-full flex items-center justify-center py-10">
-            <div className="relative w-full max-w-[70rem] px-4">
-              <EmblaCarousel slides={slides} />
+    <section className="mx-auto max-w-7xl px-6 py-16 sm:px-10 lg:px-16"><p className="text-xs font-bold uppercase tracking-[0.2em] text-teal-700 dark:text-teal-400">Beyond the clinic</p><h2 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">Conferences & academic events</h2><p className="mt-3 text-stone-600 dark:text-stone-400">42nd Annual Conference of the Odisha State Ophthalmological Society, 2026</p><div className="mt-8 grid gap-4 sm:aspect-[2/1] sm:grid-cols-[2fr_1fr] sm:gap-6"><Image src="/about/osocon-2026-stage.jpeg" alt="A group on stage at the 2026 Odisha State Ophthalmological Society conference" width={1280} height={960} className="aspect-[4/3] h-auto w-full rounded-2xl object-cover sm:h-full sm:min-h-0" /><Image src="/about/osocon-2026-presentation.jpeg" alt="A presentation at the 2026 Odisha State Ophthalmological Society conference" width={720} height={1280} className="h-auto w-full rounded-2xl sm:h-full sm:min-h-0 sm:object-cover" /></div></section>
+        <section className="w-full border-y border-stone-200 bg-white/70 dark:border-stone-800 dark:bg-stone-950/70">
+          <div className="mx-auto max-w-7xl px-6 py-16 sm:px-10 lg:px-16">
+            <p className="text-xs font-bold uppercase tracking-[0.2em] text-teal-700 dark:text-teal-400">In conversation</p>
+            <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">More about eye care</h2>
+            <div className="mt-8 aspect-video w-full max-w-4xl overflow-hidden rounded-2xl">
+              <iframe className="h-full w-full" src="https://www.youtube.com/embed/YQ7CdZGyfXE?start=134&rel=0&modestbranding=1&controls=1&iv_load_policy=3&disablekb=1&playsinline=1" title="Video featuring Dr Anuradha Pradhan" allow="autoplay; encrypted-media; picture-in-picture" allowFullScreen />
             </div>
           </div>
-
-          <div className="w-full relative px-[5vw] flex flex-col sm:flex-row justify-evenly items-start xl:flex-row xl:justify-center 2xl:justify-evenly gap-4 text-3xl text-stone-800 dark:text-stone-200 font-bold">
-            <div className="flex flex-col items-start bg-white dark:bg-zinc-950 p-6 rounded-lg shadow-sm dark:shadow-gray-800">
-              <div className="text-xl font-bold text-stone-800 dark:text-stone-200">
-                Research Publication
-              </div>
-              <div className="text-sm font-bold text-stone-700 dark:text-stone-300">
-                DOI: 2020
-              </div>
-              {/* <div className="text-xl font-bold text-stone-800 dark:text-stone-200">
-                Oculoplasty
-              </div>
-              <div className="text-sm font-normal text-stone-700 dark:text-stone-200">
-                LVPEI
-              </div> */}
-            </div>
-            <div className="aspect-w-1 aspect-h-1 bg-white dark:bg-zinc-950 p-6 rounded-lg shadow-sm dark:shadow-gray-800">
-              <div className="text-2xl text-stone-800 dark:text-stone-200 font-semibold">
-                Infantile simple dacryops: clinicopathological correlation and
-                immunocharacterization
-              </div>
-              <p className="text-lg text-stone-700 dark:text-stone-300 mx-auto max-w-4xl">
-                Anuradha Pradhan, Devjyoti Tripathy, Ruchi Mittal
-              </p>
-              <a
-                href="https://pubmed.ncbi.nlm.nih.gov/32709788/"
-                className="text-sm text-stone-700 dark:text-stone-300 mx-auto max-w-4xl"
-                target="_blank"
-              >
-                https://pubmed.ncbi.nlm.nih.gov/32709788
-              </a>
-            </div>
+        </section>
+        <section className="w-full max-w-7xl px-6 py-16 sm:px-10 lg:px-16 lg:py-20">
+          <p className="text-xs font-bold uppercase tracking-[0.2em] text-teal-700 dark:text-teal-400">Academic work</p>
+          <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">Research publications</h2>
+          <p className="mt-4 max-w-2xl leading-7 text-stone-600 dark:text-stone-400">I have an active presence in academics and research, with papers published in medical journals and a focus on contributing to ophthalmology.</p>
+          <div className="mt-8"><EmblaCarousel slides={slides} /></div>
+          <div className="mt-8 grid gap-4">
+            {[
+              { year: "2020", title: "Infantile simple dacryops: clinicopathological correlation and immunocharacterization", authors: "Anuradha Pradhan, Devjyoti Tripathy, Ruchi Mittal", url: "https://pubmed.ncbi.nlm.nih.gov/32709788/" },
+              { year: "2019", title: "Thyroid eye disease survey: An anonymous web-based survey in the Indian subcontinent", authors: "Anuradha Pradhan, Anasua Ganguly, Milind N Naik, Akshay Gopinathan Nair, Savari Desai, Suryasnata Rath", url: "https://pubmed.ncbi.nlm.nih.gov/31821863/" },
+              { year: "2016", title: "Tenzel’s: an adorable reconstruction surgery to create beautiful near normal eyelids.", authors: "Anuradha Pradhan, Ratan Deep Kumar Agrawalla, Sharmistha Behera, Pramod Kumar Sharma, Kanhei Charan", url: "https://www.ijooo.org/article-details/3085/" },
+            ].map((paper) => (
+              <article key={paper.url} className="rounded-2xl border border-stone-200 bg-white p-6 dark:border-stone-800 dark:bg-zinc-950 sm:flex sm:gap-8">
+                <p className="shrink-0 text-sm font-bold text-teal-700 dark:text-teal-400">{paper.year}</p>
+                <div className="mt-2 sm:mt-0"><h3 className="text-lg font-semibold">{paper.title}</h3><p className="mt-2 text-sm leading-6 text-stone-600 dark:text-stone-400">{paper.authors}</p><a href={paper.url} target="_blank" rel="noreferrer" className="mt-3 inline-block text-sm font-semibold text-teal-700 hover:underline dark:text-teal-400">Read publication ↗</a></div>
+              </article>
+            ))}
           </div>
-          <br />
-
-          <div className="w-full relative px-[5vw] flex flex-col sm:flex-row justify-evenly items-start xl:flex-row xl:justify-center 2xl:justify-evenly gap-4 text-3xl text-stone-800 dark:text-stone-200 font-bold">
-            <div className="flex flex-col items-start bg-white dark:bg-zinc-950 p-6 rounded-lg shadow-sm dark:shadow-gray-800">
-              <div className="text-xl font-bold text-stone-800 dark:text-stone-200">
-                Research Publication
-              </div>
-              <div className="text-sm font-bold text-stone-700 dark:text-stone-300">
-                DOI: 2019
-              </div>
-              {/* <div className="text-xl font-bold text-stone-800 dark:text-stone-200">
-                Oculoplasty
-              </div>
-              <div className="text-sm font-normal text-stone-700 dark:text-stone-200">
-                LVPEI
-              </div> */}
-            </div>
-            <div className="aspect-w-1 aspect-h-1 bg-white dark:bg-zinc-950 p-6 rounded-lg shadow-sm dark:shadow-gray-800">
-              <div className="text-2xl text-stone-800 dark:text-stone-200 font-semibold">
-                Thyroid eye disease survey: An anonymous web-based survey in the
-                Indian subcontinent
-              </div>
-              <p className="text-lg text-stone-700 dark:text-stone-300 mx-auto max-w-4xl">
-                Anuradha Pradhan, Anasua Ganguly, Milind N Naik, Akshay
-                Gopinathan Nair, Savari Desai, Suryasnata Rath
-              </p>
-              <a
-                href="https://pubmed.ncbi.nlm.nih.gov/31821863/"
-                className="text-sm text-stone-700 dark:text-stone-300 mx-auto max-w-4xl"
-                target="_blank"
-              >
-                https://pubmed.ncbi.nlm.nih.gov/31821863
-              </a>
-            </div>
-          </div>
-          <br />
-
-          <div className="w-full relative px-[5vw] flex flex-col sm:flex-row justify-evenly items-start xl:flex-row xl:justify-center 2xl:justify-evenly gap-4 text-3xl text-stone-800 dark:text-stone-200 font-bold ">
-            <div className="flex flex-col items-start bg-white dark:bg-zinc-950 p-6 rounded-lg shadow-sm dark:shadow-gray-800">
-              <div className="text-xl font-bold text-stone-800 dark:text-stone-200">
-                Research Publication
-              </div>
-              <div className="text-sm font-bold text-stone-700 dark:text-stone-300">
-                DOI: 2016
-              </div>
-              {/* <div className="text-xl font-bold text-stone-800 dark:text-stone-200">
-                Oculoplasty
-              </div>
-              <div className="text-sm font-normal text-stone-700 dark:text-stone-200">
-                LVPEI
-              </div> */}
-            </div>
-            <div className="aspect-w-1 aspect-h-1 bg-white dark:bg-zinc-950 p-6 rounded-lg shadow-sm dark:shadow-gray-800">
-              <div className="text-2xl text-stone-800 dark:text-stone-200 font-semibold">
-                Tenzel’s: an adorable reconstruction surgery to create beautiful
-                near normal eyelids.
-              </div>
-              <p className="text-lg text-stone-700 dark:text-stone-300 mx-auto max-w-4xl">
-                Anuradha Pradhan, Ratan Deep Kumar Agrawalla, Sharmistha Behera,
-                Pramod Kumar Sharma, Kanhei Charan
-              </p>
-              <a
-                href="https://www.ijooo.org/article-details/3085/"
-                className="text-sm text-stone-700 dark:text-stone-300 mx-auto max-w-4xl"
-                target="_blank"
-              >
-                https://www.ijooo.org/article-details/3085
-              </a>
-            </div>
-          </div>
-          <br />
-        </div>
+        </section>
       </div>
 
       <Footer />
