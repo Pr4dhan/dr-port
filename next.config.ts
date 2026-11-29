@@ -3,7 +3,13 @@ import path from "path";
 
 const nextConfig: NextConfig = {
   images: {
-    domains: ["res.cloudinary.com"],
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "res.cloudinary.com",
+        pathname: "/pr4dhan/image/upload/**",
+      },
+    ],
   },
   // Fix for "Detected multiple lockfiles" warning
   outputFileTracingRoot: path.join(process.cwd()),
