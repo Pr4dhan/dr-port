@@ -53,7 +53,7 @@ export default function OpticarePage() {
           </div>
           <div className="relative">
             <div className="absolute -left-5 -top-5 h-32 w-32 rounded-full bg-teal-400/20 blur-3xl" />
-            <div className="relative overflow-hidden rounded-[2rem] border border-stone-200 bg-stone-100 shadow-xl shadow-stone-900/10 dark:border-stone-800 dark:bg-stone-900">
+            <div className="relative overflow-hidden rounded-4xl border border-stone-200 bg-stone-100 shadow-xl shadow-stone-900/10 dark:border-stone-800 dark:bg-stone-900">
               <ClinicGallery />
               <div className="flex items-center justify-between gap-4 bg-white p-5 dark:bg-stone-900 sm:p-6">
                 <div><p className="text-xs font-semibold uppercase tracking-[0.18em] text-teal-700 dark:text-teal-400">Your neighbourhood eye hub</p><p className="mt-1 font-semibold">Opticare Eye Hub</p></div>
@@ -76,7 +76,7 @@ export default function OpticarePage() {
       </section>
 
       <section className="mx-auto max-w-7xl px-6 py-16 sm:px-10 lg:px-16 lg:py-24">
-        <div className="grid gap-8 rounded-[2rem] bg-stone-900 p-8 text-white dark:bg-teal-950 sm:p-12 lg:grid-cols-[1fr_auto] lg:items-center">
+        <div className="grid gap-8 rounded-4xl bg-stone-900 p-8 text-white dark:bg-teal-950 sm:p-12 lg:grid-cols-[1fr_auto] lg:items-center">
           <div><p className="text-xs font-bold uppercase tracking-[0.2em] text-teal-300">We’re here to help</p><h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">Let’s look after your vision.</h2><p className="mt-4 max-w-xl leading-7 text-stone-300">Call or email Opticare Eye Hub to ask about your visit. You can also follow along on social media.</p></div>
           <div className="flex flex-col items-start gap-4 lg:items-end"><a href="tel:+917978641851" className="text-2xl font-semibold tracking-tight hover:text-teal-300">+91 79786 41851</a><a href="mailto:opticareeyehub@gmail.com" className="inline-flex items-center gap-2 text-sm text-stone-300 hover:text-white"><Mail size={16} /> opticareeyehub@gmail.com</a><div className="mt-2 flex flex-wrap gap-3"><a href="https://www.instagram.com/opticareeyehub/" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/25 px-4 py-2 text-sm hover:bg-white/10"><FaInstagram /> Instagram <ArrowUpRight size={14} /></a><a href="https://www.facebook.com/p/Opticare-Eye-Hub-61595544686923/" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/25 px-4 py-2 text-sm hover:bg-white/10"><FaFacebookF /> Find us on Facebook <ArrowUpRight size={14} /></a></div></div>
         </div>
