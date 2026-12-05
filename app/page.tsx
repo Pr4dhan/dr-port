@@ -38,7 +38,7 @@ export default function Home() {
           </div>
         </div>
 
-        <CardContainer className="inter-var max-w-[400px] md:pl-4 p-4 md:p-0">
+        <CardContainer className="inter-var max-w-[400px] px-4 md:pr-0">
           <CardBody className="bg-gray-50 relative group/card dark:hover:shadow-2xl dark:hover:shadow-emerald-500/[0.1] dark:bg-black dark:border-white/[0.2] border-black/[0.1] w-auto sm:w-[20rem] h-auto rounded-xl border-3">
             <div className="relative w-full">
               <CardItem className="w-full">
