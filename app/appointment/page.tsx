@@ -32,6 +32,7 @@ const locations = [
   {
     id: "opticare-booking",
     name: "OPTICARE Eye Hub",
+    link: "/opticare",
     area: "Niladri Vihar, Bhubaneswar",
     image:
       "https://res.cloudinary.com/pr4dhan/image/upload/v1795937536/Opticare.jpg",
@@ -97,7 +98,9 @@ export default function Appointment() {
                     {location.area}
                   </p>
                   <h3 className="mt-2 text-xl font-bold tracking-tight sm:text-2xl">
-                    {location.name}
+                    <a href={location.link} rel="noopener noreferrer" >
+                      {location.name}
+                    </a>
                   </h3>
                 </div>
               </div>
