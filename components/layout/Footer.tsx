@@ -35,7 +35,7 @@ export default function Footer() {
               href="/opticare"
               className="text-stone-600 dark:text-stone-400 hover:text-stone-800 font-bold dark:hover:text-stone-200"
             >
-              Opticare
+              OPTICARE
             </Link>
           </li>
         </ul>
@@ -63,10 +63,9 @@ export default function Footer() {
       >
         DrAnuradhaPradhan
       </h1>
-    </footer> 
+    </footer>
   );
 }
-
 
 // text-[clamp(2rem,6vw,7rem)]
 // text-4xl md:text-[6rem]s

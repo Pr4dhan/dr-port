@@ -121,7 +121,7 @@ export default function Header() {
                     className="flex items-center gap-4 hover:text-primary dark:hover:text-teal-500 hover:bg-gray-100 dark:hover:bg-zinc-900 px-1 py-1 rounded-md"
                   >
                     <span className="relative block font-semibold text-sm xl:text-base">
-                      Opticare
+                      OPTICARE
                     </span>
                   </Link>
                 </nav>

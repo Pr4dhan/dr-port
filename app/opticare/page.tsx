@@ -15,7 +15,7 @@ import Footer from "@/components/layout/Footer";
 import ClinicGallery from "./ClinicGallery";
 
 export const metadata: Metadata = {
-  title: "Opticare Eye Hub | Eye Care in Bhubaneswar",
+  title: "OPTICARE Eye Hub | Eye Care in Bhubaneswar",
   description:
     "Visit Opticare Eye Hub in Niladri Vihar, Bhubaneswar. Contact us for eye care and consultation information.",
   openGraph: {
@@ -57,8 +57,8 @@ export default function OpticarePage() {
             </div>
             <h1 className="max-w-2xl text-4xl font-bold leading-[1.08] tracking-tight sm:text-6xl xl:text-7xl">
               Welcome to{" "}
-              <span className="whitespace-nowrap text-teal-700 dark:text-teal-400">
-                Opticare Eye Hub
+              <span className="whitespace-nowrap text-sky-700 dark:text-sky-400">
+                OPTICARE Eye Hub
               </span>
             </h1>
             <p className="mt-7 text-xl font-semibold text-stone-700 dark:text-stone-300 sm:text-2xl">
@@ -95,7 +95,7 @@ export default function OpticarePage() {
                   <p className="text-xs font-semibold uppercase tracking-[0.18em] text-teal-700 dark:text-teal-400">
                     Your neighbourhood eye hub
                   </p>
-                  <p className="mt-1 font-semibold">Opticare Eye Hub</p>
+                  <p className="mt-1 font-semibold">OPTICARE Eye Hub</p>
                 </div>
                 <a
                   href={mapsUrl}
