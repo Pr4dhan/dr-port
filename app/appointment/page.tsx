@@ -27,7 +27,7 @@ const locations = [
     hours: "9:00 AM – 2:00 PM",
     address: "10, Janpath, Satya Nagar, Bhubaneswar, Odisha 751007",
     // map: "https://www.google.com/maps/search/?api=1&query=Kar+Vision+Eye+Hospital+10+Janpath+Satya+Nagar+Bhubaneswar",
-    phones: [{ label: "+91 94387 94618", href: "+919438794618" }],
+    // phones: [{ label: "+91 94387 94618", href: "+919438794618" }],
   },
   {
     id: "opticare-booking",
@@ -141,7 +141,7 @@ export default function Appointment() {
                 </div>
               </div>
               <div className="flex flex-wrap gap-3 border-t border-stone-100 pt-3 dark:border-stone-800">
-                {location.phones.map((phone) => (
+                {location.phones?.map((phone) => (
                   <a
                     key={phone.href}
                     href={`tel:${phone.href}`}
