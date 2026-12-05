@@ -43,7 +43,7 @@ export default function Home() {
             <div className="relative w-full">
               <CardItem className="w-full">
                 <Image
-                  src="https://res.cloudinary.com/pr4dhan/image/upload/v1767690070/main_cz3dqa.webp"
+                  src="https://res.cloudinary.com/pr4dhan/image/upload/v1796439401/base-image_v261b6.jpg"
                   height="1000"
                   width="1000"
                   className="h-full w-full object-cover rounded-xl group-hover/card:shadow-xl"
@@ -56,7 +56,7 @@ export default function Home() {
                 className="w-full absolute top-0 left-0"
               >
                 <Image
-                  src="https://res.cloudinary.com/pr4dhan/image/upload/v1767689951/top_ic942a.webp"
+                  src="https://res.cloudinary.com/pr4dhan/image/upload/v1796439401/top-image_lu9nur.png"
                   height="1000"
                   width="1000"
                   className="h-full w-full object-cover rounded-xl group-hover/card:shadow-xl"
