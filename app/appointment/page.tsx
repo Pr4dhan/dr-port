@@ -26,7 +26,7 @@ const locations = [
     days: "Monday – Thursday",
     hours: "9:00 AM – 2:00 PM",
     address: "10, Janpath, Satya Nagar, Bhubaneswar, Odisha 751007",
-    map: "https://www.google.com/maps/search/?api=1&query=Kar+Vision+Eye+Hospital+10+Janpath+Satya+Nagar+Bhubaneswar",
+    // map: "https://www.google.com/maps/search/?api=1&query=Kar+Vision+Eye+Hospital+10+Janpath+Satya+Nagar+Bhubaneswar",
     phones: [{ label: "+91 94387 94618", href: "+919438794618" }],
   },
   {
@@ -98,9 +98,7 @@ export default function Appointment() {
                     {location.area}
                   </p>
                   <h3 className="mt-2 text-xl font-bold tracking-tight sm:text-2xl">
-                    <a href={location.link} rel="noopener noreferrer" >
-                      {location.name}
-                    </a>
+                    {location.link ? (<Link href={location.link} >{location.name}</Link>) : (location.name)}
                   </h3>
                 </div>
               </div>
@@ -130,14 +128,15 @@ export default function Appointment() {
                     <p className="mt-1 text-sm leading-6 text-stone-600 dark:text-stone-400">
                       {location.address}
                     </p>
-                    <a
-                      href={location.map}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="mt-2 inline-flex items-center gap-1 text-sm font-semibold text-teal-700 hover:underline dark:text-teal-400"
-                    >
+                    {location.map && (
+                      <a
+                        href={location.map}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="mt-2 inline-flex items-center gap-1 text-sm font-semibold text-teal-700 hover:underline dark:text-teal-400"
+                      >
                       Get directions <ArrowUpRight size={15} />
-                    </a>
+                    </a>)}
                   </div>
                 </div>
               </div>
